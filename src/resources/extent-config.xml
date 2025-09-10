@@ -1,0 +1,32 @@
+<extentreports>
+    <configuration>
+        <!-- Report Theme -->
+        <theme>standard</theme>
+        
+        <!-- Report Name -->
+        <reportName>Paperflite Automation Test Report</reportName>
+        
+        <!-- Document Title -->
+        <documentTitle>Paperflite Automation Results</documentTitle>
+        
+        <!-- Encoding -->
+        <encoding>utf-8</encoding>
+
+        <!-- Chart Location -->
+        <chartLocation>top</chartLocation>
+
+        <!-- Enable/Disable Timeline -->
+        <enableTimeline>true</enableTimeline>
+
+        <!-- Custom CSS (optional) -->
+        <css>
+            .badge-primary { background-color: #007bff; }
+            .nav-wrapper { background-color: #002855; }
+        </css>
+
+        <!-- Custom JS (optional) -->
+        <js>
+            console.log("Paperflite Automation Report Loaded!");
+        </js>
+    </configuration>
+</extentreports>
